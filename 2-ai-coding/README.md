@@ -33,6 +33,7 @@ max_completion_tokens=500)
 Note: The exact replacement model name is not confirmed in the uploaded code.
 
 4. How I found the bug
+
 1. I ran the application using Streamlit.
 2. I entered my Groq API key.
 3. I submitted an e-commerce-related question.
@@ -43,4 +44,6 @@ Note: The exact replacement model name is not confirmed in the uploaded code.
 5. Learning outcome
 I learned that AI-generated code may contain incorrect API configurations. I also learned how to read error messages, debug API integration issues, update model configurations, and test the application after fixing bugs.
 
-Key takeaway: AI can speed up coding, but understanding, debugging, and validating the generated code are essential for building a working application.
+Key takeaway: 
+
+AI can speed up coding, but understanding, debugging, and validating the generated code are essential for building a working application.
