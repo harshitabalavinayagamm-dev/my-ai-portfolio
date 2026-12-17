@@ -13,11 +13,11 @@ Through the Generative AI module, I gained practical knowledge of Python program
 
 2. Projects Completed and Skills Learned
 Project	Key skills learned
-Inventory Reorder Advisor	Python, Pandas, inventory analysis, reorder calculations, supplier email generation using AI, CSV downloads.
-Bank Support Bot	Conversational AI, prompt engineering, chatbot development, customer query handling.
-Image Classifier	Image uploading, image understanding, vision AI integration, image description generation.
-E-Commerce Bot	AI chatbot development, topic restriction, system prompts, shopping-related query handling.
-AI Scratch	Machine learning fundamentals, handwritten digit recognition, model training, prediction, accuracy evaluation.
+Inventory Reorder Advisor : 	Python, Pandas, inventory analysis, reorder calculations, supplier email generation using AI, CSV downloads.
+Bank Support Bot	: Conversational AI, prompt engineering, chatbot development, customer query handling.
+Image Classifier	: Image uploading, image understanding, vision AI integration, image description generation.
+E-Commerce Bot	: AI chatbot development, topic restriction, system prompts, shopping-related query handling.
+AI Scratch	: Machine learning fundamentals, handwritten digit recognition, model training, prediction, accuracy evaluation.
 
 3. Technical Skills Acquired
 - Python Programming: Writing functions, handling data, conditions and loops.
