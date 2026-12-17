@@ -5,6 +5,7 @@
 # AI-Projects-Placements
 
 STUDENT NAME: HARSHITA
+
 COURSE: GENERATIVE AI MODULE
 
 1. Overall Learning Outcomes
@@ -31,16 +32,12 @@ AI Scratch	Machine learning fundamentals, handwritten digit recognition, model t
 
 4. Challenges and Learning
 During these projects, I faced challenges such as API errors, unavailable AI models, package installation issues, and incorrect API request formats.
-
 I learned to debug errors, select suitable AI models, validate outputs, manage API keys securely, and test applications before submission.
-
 One important lesson was that AI should not be used for every task. For example, inventory calculations should be performed using Python and Pandas, while AI should be used for generating supplier emails.
 
 5. Overall Reflection
 The Generative AI module helped me move from understanding AI concepts to building practical AI-powered applications. I gained confidence in developing chatbots, working with image-based AI, integrating APIs, and applying machine learning concepts.
-
 I also learned that successful AI application development requires a combination of programming knowledge, problem-solving skills, prompt engineering, testing, and responsible AI usage.
-
 My biggest takeaway: I learned how to combine traditional programming with Generative AI to develop useful, interactive, and real-world applications. Going forward, I want to improve my skills in advanced AI models, RAG, agentic AI, and deployment of AI applications.
 
 # Inventory Reorder Advisor (AI-13)
