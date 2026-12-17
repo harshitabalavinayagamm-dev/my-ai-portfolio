@@ -1,8 +1,48 @@
 
 
-https://github.com/user-attachments/assets/a2196e93-540f-4ce1-999a-c7cafcc726c8
+
 
 # AI-Projects-Placements
+
+STUDENT NAME: HARSHITA
+COURSE: GENERATIVE AI MODULE
+
+1. Overall Learning Outcomes
+Through the Generative AI module, I gained practical knowledge of Python programming, AI integration, prompt engineering, API usage, and Streamlit application development. I learned how to build AI-powered applications that solve real-world problems by combining traditional programming with Generative AI.
+
+2. Projects Completed and Skills Learned
+Project	Key skills learned
+Inventory Reorder Advisor	Python, Pandas, inventory analysis, reorder calculations, supplier email generation using AI, CSV downloads.
+Bank Support Bot	Conversational AI, prompt engineering, chatbot development, customer query handling.
+Image Classifier	Image uploading, image understanding, vision AI integration, image description generation.
+E-Commerce Bot	AI chatbot development, topic restriction, system prompts, shopping-related query handling.
+AI Scratch	Machine learning fundamentals, handwritten digit recognition, model training, prediction, accuracy evaluation.
+
+3. Technical Skills Acquired
+- Python Programming: Writing functions, handling data, conditions and loops.
+- Generative AI: Understanding LLMs and using AI models for content generation.
+- Prompt Engineering: Creating effective system prompts and instructions.
+- API Integration: Connecting applications with Groq API and handling API responses.
+- Streamlit: Developing interactive web applications.
+- Pandas: Data processing, calculations, and CSV handling.
+- Machine Learning: Training models, making predictions, and evaluating accuracy.
+- Error Handling: Identifying and resolving API, model, and application errors.
+- GitHub: Uploading, organizing, and managing project source code.
+
+4. Challenges and Learning
+During these projects, I faced challenges such as API errors, unavailable AI models, package installation issues, and incorrect API request formats.
+
+I learned to debug errors, select suitable AI models, validate outputs, manage API keys securely, and test applications before submission.
+
+One important lesson was that AI should not be used for every task. For example, inventory calculations should be performed using Python and Pandas, while AI should be used for generating supplier emails.
+
+5. Overall Reflection
+The Generative AI module helped me move from understanding AI concepts to building practical AI-powered applications. I gained confidence in developing chatbots, working with image-based AI, integrating APIs, and applying machine learning concepts.
+
+I also learned that successful AI application development requires a combination of programming knowledge, problem-solving skills, prompt engineering, testing, and responsible AI usage.
+
+My biggest takeaway: I learned how to combine traditional programming with Generative AI to develop useful, interactive, and real-world applications. Going forward, I want to improve my skills in advanced AI models, RAG, agentic AI, and deployment of AI applications.
+
 # Inventory Reorder Advisor (AI-13)
 
 A Streamlit application that analyses inventory CSV data with pandas, identifies products at risk of stockout, and uses the Groq API to draft one purchase-request email per supplier.
