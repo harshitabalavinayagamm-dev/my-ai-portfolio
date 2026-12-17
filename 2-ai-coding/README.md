@@ -20,6 +20,7 @@ Bug: Incorrect or unavailable Groq model name.
 The application generated an API error when calling the Groq model. The chatbot could not generate responses.
 
 3. Fix applied
+
 I checked the model name in the API request and replaced it with a model identifier available to my Groq account.
 
 Example:
@@ -28,18 +29,16 @@ create(model="available-model-name",
 messages=messages,   
 temperature=0.2,    
 max_completion_tokens=500)
-
-
 Note: The exact replacement model name is not confirmed in the uploaded code.
 
 4. How I found the bug
 
-1. I ran the application using Streamlit.
-2. I entered my Groq API key.
-3. I submitted an e-commerce-related question.
-4. I observed the API error in the application.
-5. I checked the Groq API call and identified the model configuration as the issue.
-6. I corrected the model name and tested the chatbot again.
+I ran the application using Streamlit.
+I entered my Groq API key.
+I submitted an e-commerce-related question.
+I observed the API error in the application.
+I checked the Groq API call and identified the model configuration as the issue.
+I corrected the model name and tested the chatbot again.
 
 5. Learning outcome
 I learned that AI-generated code may contain incorrect API configurations. I also learned how to read error messages, debug API integration issues, update model configurations, and test the application after fixing bugs.
